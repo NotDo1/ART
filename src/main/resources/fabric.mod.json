@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "astralblade",
+  "version": "${version}",
+  "name": "Astral Rift Blade",
+  "description": "Thien Tinh Cu Kiem - Thanh kiem Fantasy voi combo tram khi, chieu thuc chuot phai, va tuyet ky V xe rach khong gian trieu hoi cu kiem.",
+  "authors": [
+    "Aethelgard Studio"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.aethelgard.astralblade.AstralBladeMod"
+    ],
+    "client": [
+      "com.aethelgard.astralblade.client.AstralBladeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

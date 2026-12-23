@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "AEA",
+    " S "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "E": "minecraft:nether_star",
+    "S": "minecraft:netherite_sword"
+  },
+  "result": {
+    "id": "astralblade:astral_greatsword",
+    "count": 1
+  }
+}
